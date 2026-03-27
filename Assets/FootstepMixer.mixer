@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-8593497149667183210
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: bce233170ab413c429c6956a117896d3
+  m_EffectName: SFX Reverb
+  m_MixLevel: 2a57de5cc2a447e4385e124849f58fed
+  m_Parameters:
+  - m_ParameterName: Dry Level
+    m_GUID: 5f6a0718af5efea428fd4d69bf448ca7
+  - m_ParameterName: Room
+    m_GUID: 09916cad5f4951e4fa093516393d9481
+  - m_ParameterName: Room HF
+    m_GUID: ebf12c8d4a118aa4bbf7e759a1ef0c3b
+  - m_ParameterName: Decay Time
+    m_GUID: 08c8643b9774c6d46af84bfb5ab5fffe
+  - m_ParameterName: Decay HF Ratio
+    m_GUID: 2bf3be28dd381194fa79201398708b56
+  - m_ParameterName: Reflections
+    m_GUID: cd3814a3fd7933848bd60bd1fc25cbdf
+  - m_ParameterName: Reflect Delay
+    m_GUID: 2c9a58461cf8cbe4e96eb5811ab3c9a2
+  - m_ParameterName: Reverb
+    m_GUID: 09f0f9f88d2c23e438a2afb2eef67385
+  - m_ParameterName: Reverb Delay
+    m_GUID: 8a040832f3837884281b6bde76ce948d
+  - m_ParameterName: Diffusion
+    m_GUID: 4c6bca1893783b945b2a9d3a2d97e485
+  - m_ParameterName: Density
+    m_GUID: 8bb27e666f99ab648855791d57299332
+  - m_ParameterName: HF Reference
+    m_GUID: 477539aceb7c7d04dab99207ad5a6a42
+  - m_ParameterName: Room LF
+    m_GUID: 8954fb3e8b403824692fa5d627d68707
+  - m_ParameterName: LF Reference
+    m_GUID: 87e0c7040ac375a4096e78439befa04c
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &-3375171226532164954
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 803eb9727ee74da48bad45b4433e45f7
+  m_EffectName: Highpass Simple
+  m_MixLevel: 1815362a1de74184bbad43ca8953ad47
+  m_Parameters:
+  - m_ParameterName: Cutoff freq
+    m_GUID: 985beb9de29e6ea4a8da095a608a4d81
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &-1871010646620122711
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 56d8df6879f93eb46979e6035eadf860
+  m_EffectName: Lowpass Simple
+  m_MixLevel: 3837d610ad347f14499353bba0f4dd5a
+  m_Parameters:
+  - m_ParameterName: Cutoff freq
+    m_GUID: 02d5a85e9ccdfa04691d641ec2d2a4dc
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FootstepMixer
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300002}
+  m_Snapshots:
+  - {fileID: 24500006}
+  m_StartSnapshot: {fileID: 24500006}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters:
+  - guid: a04d0f0ed7065cf4bb0cfa47539c3ca5
+    name: FootstepVolume
+  - guid: 985beb9de29e6ea4a8da095a608a4d81
+    name: Highpass
+  - guid: 02d5a85e9ccdfa04691d641ec2d2a4dc
+    name: CaveLowpass
+  - guid: 5f6a0718af5efea428fd4d69bf448ca7
+    name: ReverbAmount
+  m_AudioMixerGroupViews:
+  - guids:
+    - bfe701ced7a90f3498833f5c533c192c
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500006}
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: bfe701ced7a90f3498833f5c533c192c
+  m_Children: []
+  m_Volume: a04d0f0ed7065cf4bb0cfa47539c3ca5
+  m_Pitch: 4d6a1e3508c34ec44aa53ed1f7e5f957
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 24400004}
+  - {fileID: -1871010646620122711}
+  - {fileID: -8593497149667183210}
+  - {fileID: -3375171226532164954}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400004
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 862be0664064b9147bace5aa51da312d
+  m_EffectName: Attenuation
+  m_MixLevel: 7ad2c88e82084794ba02c6cdce1bd404
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500006
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 8b5356cc0a369c645bb095e728ba20be
+  m_FloatValues: {}
+  m_TransitionOverrides: {}
